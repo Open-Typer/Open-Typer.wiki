@@ -15,3 +15,4 @@ Open-Typer is a free and open source software for typewriting training and educa
 
 ## More information
 [Download](https://github.com/Open-Typer/Open-Typer/wiki/Download)
+[Build instructions](https://github.com/Open-Typer/Open-Typer/wiki/Build-instructions)
