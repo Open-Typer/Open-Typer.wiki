@@ -9,4 +9,4 @@ Contains the main function, which:
 ## Command line arguments
 Command line arguments are only used by the updater (see updater/updater.cpp) right now.
 
-The only argument is the old executable name. The main function uses it to move the old executable after an update.
+The only argument is the old executable name. The main function uses it to remove the old executable after an update.
