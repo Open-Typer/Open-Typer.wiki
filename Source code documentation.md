@@ -3,7 +3,7 @@
 Source files are in multiple directories. Header files follow the same structure as source files, but they are in the `include` directory.
 
 ## Root directory
-* main.cpp
+* [main.cpp](https://github.com/Open-Typer/Open-Typer/wiki/main.cpp)
 * opentyper.cpp
 * levelsummary.cpp
 * simplecolordialog.cpp
