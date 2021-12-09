@@ -8,6 +8,7 @@ Source files are in multiple directories. Header files follow the same structure
 * levelsummary.cpp
 * simplecolordialog.cpp
 * paperconfigdialog.cpp
+* timedialog.cpp
 
 ## core
 * configfile.cpp
@@ -26,6 +27,7 @@ Source files are in multiple directories. Header files follow the same structure
 
 ## options
 * optionswindow.cpp
+* behavior.cpp
 * keyboard.cpp
 * customization.cpp
 
